@@ -95,6 +95,11 @@
     "seasonImg": "https://ssl.nexon.com/s2/game/fc/online/obt/externalAssets/new/season/26fsl.png"
   },
   {
+    "seasonId": 894,
+    "className": "EVO-25FSL (EVO-25 FCO Superchampions League)",
+    "seasonImg": "https://ssl.nexon.com/s2/game/fc/online/obt/externalAssets/new/season/evo_25fsl.png"
+  },
+  {
     "seasonId": 850,
     "className": "25FSL (25 FCO Superchampions League)",
     "seasonImg": "https://ssl.nexon.com/s2/game/fc/online/obt/externalAssets/new/season/25fsl.png"
@@ -263,6 +268,11 @@
     "seasonId": 858,
     "className": "26HR (26 Heroes)",
     "seasonImg": "https://ssl.nexon.com/s2/game/fc/online/obt/externalAssets/new/season/26hr.png"
+  },
+  {
+    "seasonId": 895,
+    "className": "EVO-25HR (EVO-25 Heroes)",
+    "seasonImg": "https://ssl.nexon.com/s2/game/fc/online/obt/externalAssets/new/season/evo_25hr.png"
   },
   {
     "seasonId": 835,
